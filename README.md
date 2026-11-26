@@ -2,8 +2,8 @@
 <h3 align="center">Software Engineer | C# / .NET, React & Flutter | M.Sc. Computer Engineering (IoT Systems), Germany</h3>
 
 - 🔭 I’m currently working on **Web, mobile and cloud applications, including a learning platform for neurodiverse learners, OMR exam-scanning tools, and workflow automation.**
-- 🌱 I’m currently learning **Computer Engineering (IoT Systems) at Hochschule Nordhausen, and German (A1).**
-- 💬 Ask me about **C#, .NET, ASP.NET Web API, React, Flutter, SQL, AWS, and automating manual workflows.**
+- 🌱 I’m currently learning **Computer Engineering (IoT Systems) at Hochschule Nordhausen.**
+- 💬 Ask me about **C#, .NET, ASP.NET Web API, React, Flutter, SQL, Postgres, AWS, and automating manual workflows.**
 - 📫 How to reach me: **mohamedshajahan026@gmail.com**
 
 ### Connect with me
