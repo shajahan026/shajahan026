@@ -6,6 +6,10 @@
 - 💬 Ask me about **C#, .NET, ASP.NET Web API, React, Flutter, SQL, PostgreSQL, AWS, and automating manual workflows.**
 - 📫 How to reach me: **mohamedshajahan026@gmail.com**
 
+### Portfolio
+
+[Visit my portfolio](https://shajahan026.github.io/) · [Download my CV](https://shajahan026.github.io/assets/Mohamed-Shajahan-CV.pdf)
+
 ### Connect with me
 
 [GitHub](https://github.com/shajahan026) · [LinkedIn](https://www.linkedin.com/in/mohamed-shajahan-7064441a1/)
