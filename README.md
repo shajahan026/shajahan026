@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on **Web, mobile and cloud applications, including a learning platform for neurodiverse learners, OMR exam-scanning tools, and workflow automation.**
 - 🌱 I’m currently learning **Computer Engineering (IoT Systems) at Hochschule Nordhausen.**
-- 💬 Ask me about **C#, .NET, ASP.NET Web API, React, Flutter, SQL, Postgres, AWS, and automating manual workflows.**
+- 💬 Ask me about **C#, .NET, ASP.NET Web API, React, Flutter, SQL, PostgreSQL, AWS, and automating manual workflows.**
 - 📫 How to reach me: **mohamedshajahan026@gmail.com**
 
 ### Connect with me
